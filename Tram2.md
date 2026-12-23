@@ -1,9 +1,3 @@
----  
-layout: post  
-title: "Cụm từ hôm nay học: Câu nói truyền cảm hứng về Tình yêu"  
-date: 2024-01-02  
-categories: inspiration  
----
 
 Chào các đồng học! 🌟 Sau khi đã làm quen với những lời chào hỏi ở bài trước, hôm nay mình muốn cùng các bạn bước vào một chủ đề "mềm mại" hơn, nhưng cũng đầy sức mạnh: **Tình yêu**.
 
